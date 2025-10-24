@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/AMAZONA/static/css/main.9e69522f.css",
+    "main.js": "/AMAZONA/static/js/main.d567ff89.js",
+    "static/js/453.7bc7561b.chunk.js": "/AMAZONA/static/js/453.7bc7561b.chunk.js",
+    "static/media/Content@3x.png": "/AMAZONA/static/media/Content@3x.09397888d8ad30959082.png",
+    "index.html": "/AMAZONA/index.html",
+    "main.9e69522f.css.map": "/AMAZONA/static/css/main.9e69522f.css.map",
+    "main.d567ff89.js.map": "/AMAZONA/static/js/main.d567ff89.js.map",
+    "453.7bc7561b.chunk.js.map": "/AMAZONA/static/js/453.7bc7561b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e69522f.css",
+    "static/js/main.d567ff89.js"
+  ]
+}
